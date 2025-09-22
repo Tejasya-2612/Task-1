@@ -4,7 +4,7 @@
 - **File:** `netflix_data.xlsx` (contains two sheets)
   - **Sheet 1:** `netflix_titles` → Original dataset
   - **Sheet 2:** `cleaned_netflix` → Cleaned dataset
-- **Rows/Columns:** Original = 8,707 × 12 → Cleaned = 8,707 × 12
+- **Rows/Columns:** Original = 8,808 × 12 → Cleaned = 8,707 × 12
 
 ## Handling Missing Values
 - Missing values were treated as follows:
