@@ -25,7 +25,7 @@
 | description   | 0              | 0.00           |
 
 - **Filling strategy:**
-  - `director`, `cast`, `country`, `rating`, `duration` → filled with `"Unknown"`.
+  - `director`, `cast`, `country`, `rating` → filled with `"Unknown"`.
   - `date_added` → missing values replaced with placeholder `"01-01-2000"`.
 
 ## Standardization
